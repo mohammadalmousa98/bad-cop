@@ -54,6 +54,7 @@ Please read this fairly:
 
 - It is a small test with one model. In the second shop the Buy button worked in all 5 sessions with and without Bad Cop.
 - Checking takes work. These sessions cost about 1.4 to 1.9 times as much as the ones without it.
+- Some terminal commands needed an approval nobody was there to give, on both sides. Without Bad Cop, 3 of 5 sessions stopped there and said the button was not tested. With it, all 5 found a check they were allowed to run.
 - `PROVEN` is still the AI's own word. It tells you what was tested, so you can judge it. It is not a guarantee.
 
 ## What it runs on your computer
