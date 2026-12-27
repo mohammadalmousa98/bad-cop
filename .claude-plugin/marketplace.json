@@ -1,0 +1,12 @@
+{
+  "name": "bad-cop",
+  "owner": { "name": "Mohammad Almousa", "url": "https://github.com/mohammadalmousa98" },
+  "metadata": { "description": "Makes your AI prove it before it says \"done\"." },
+  "plugins": [
+    {
+      "name": "bad-cop",
+      "source": "./",
+      "description": "Makes your AI prove it before it says \"done\"."
+    }
+  ]
+}

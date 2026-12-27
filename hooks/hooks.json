@@ -1,0 +1,16 @@
+{
+  "description": "When the AI changed files and is about to finish without a verdict, ask it once: can you prove it?",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/ask.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

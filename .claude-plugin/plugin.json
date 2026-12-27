@@ -1,0 +1,10 @@
+{
+  "name": "bad-cop",
+  "version": "1.0.0",
+  "description": "Makes your AI prove it before it says \"done\".",
+  "author": { "name": "Mohammad Almousa", "url": "https://github.com/mohammadalmousa98" },
+  "homepage": "https://github.com/mohammadalmousa98/bad-cop",
+  "repository": "https://github.com/mohammadalmousa98/bad-cop",
+  "license": "MIT",
+  "keywords": ["verification", "testing", "proof", "quality", "skill"]
+}
